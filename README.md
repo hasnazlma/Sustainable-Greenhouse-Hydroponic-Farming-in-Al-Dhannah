@@ -19,4 +19,4 @@
   - Family member (spinach & pak choy): Pak choy sprouted after one night; spinach unchanged; described as easy and low-mess.
   - Friend (basil & chili): No change after one night; described as easy but requiring careful seed placement and moisture control.
 - **Key Learnings & Next Steps:** Crops sprout at different rates, so daily tracking is needed before scaling to a cooled sensor-equipped greenhouse (sensors and alerts are planned, not yet built).
-- **Working Core Link:** https://drive.google.com/file/d/1scathnD2byuTI4Dspt0tRD9R5QEBpX7Y/view?usp=sharing
+- **Working Core Link:** https://drive.google.com/file/d/1scathnD2byuTI4Dspt0tRD9R5QEBPx7Y/view?usp=sharing
