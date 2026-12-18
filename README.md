@@ -1,5 +1,5 @@
 # Sustainable-Greenhouse-Hydroponic-Farming-in-Al-Dhannah
-## Track: Environment (Weer Hackathon)
+## Track: Environment
 
 ### Check-in 1: Team, Track, and Problem
 - **Location:** Al Dhannah City, Al Dhafra Region, Abu Dhabi
