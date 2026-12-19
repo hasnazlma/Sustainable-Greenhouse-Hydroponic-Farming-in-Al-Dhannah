@@ -42,3 +42,43 @@ Produce can be harvested and sold within a day, so it stays fresher. Controlled 
 - Imported food kilometres avoided
 - Days from harvest to sale
 - Local interest in fresh produce and moringa (short survey)
+
+# Judges guide: Dhannah Grow
+
+## Hardware: proof it works
+This is a real hands-on trial, not a simulation. We started hydroponic seeds in rockwool with five crops. Video: [video link]. Photos are in the /photos folder.
+
+| Crop | Result at day [X] |
+|---|---|
+| Pak choy | Sprouted in one night, dense seedlings, some cubes with fuzzy growth |
+| Kangkung | Growing well |
+| Spinach | Slow, fuzzy growth on some cubes |
+| Basil | Not sprouted yet |
+| Chili | Not sprouted yet (a slow crop) |
+
+Two people outside our team followed our steps themselves: a family member (spinach and pak choy) and a friend (basil and chili). Both found it easy and not messy, but said it needs patience and careful seed placement.
+
+## How it works
+```mermaid
+flowchart LR
+  subgraph REAL["Real today, done by hand"]
+    A["Seeds in rockwool"] --> B["Daily photos and notes"]
+    B --> C["Trial log: sprouting and problems"]
+    C --> D["Lessons: light, moisture, spacing"]
+  end
+  subgraph PLANNED["Planned, not built"]
+    E["Sensors: salinity, pH, temperature"] --> F["Phone app"]
+    F --> G["AI alerts and advice"]
+  end
+  D -.-> G
+```
+
+## Technical notes
+We have no software code yet. The method is manual: soak seeds, cut rockwool into cubes, wet it, make holes, sow, keep evenly moist, give light. We track each crop with photos and notes. Nothing needs to be run. The planned system is sensors feeding a phone app with AI advice.
+
+## Novelty
+Hydroponics already exists in the UAE, mostly in big-city farms. Our approach is new in where and for whom: a small town with saline soil and only one farm, aimed at beginner local growers. We track each crop separately from the first trial, and we plan low-cost sensors with AI advice for small growers. You can see the crop-by-crop tracking in the video and the table above.
+
+## What is real
+Real: the seed trial, photos, video, tester feedback and the results above. We also used an AI assistant to review our photos. It suggested uneven moisture, low light and seed spacing as possible causes, which we have not confirmed.
+Not built: sensors, phone app and AI alerts. We are not using simulated data.
