@@ -43,8 +43,6 @@ Produce can be harvested and sold within a day, so it stays fresher. Controlled 
 - Days from harvest to sale
 - Local interest in fresh produce and moringa (short survey)
 
-# Judges guide: Dhannah Grow
-
 ## Hardware: proof it works
 This is a real hands-on trial, not a simulation. We started hydroponic seeds in rockwool with five crops. Video: [video link]. Photos are in the /photos folder.
 
