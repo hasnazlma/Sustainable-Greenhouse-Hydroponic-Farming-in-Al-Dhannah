@@ -27,14 +27,22 @@ Hydroponics grows crops in recycled nutrient water instead of soil, so poor soil
 
 Produce can be harvested and sold within a day, so it stays fresher. Controlled growing needs little or no pesticide, which means less residue for families and less risk for farm workers. Residents also get easier access to fresh vegetables.
 
-## Plan
+## Plans
 
-1. Confirm local soil, water and food import conditions
-2. Design the app screens and choose starter crops
-3. Build the app prototype with simulated sensor data
-4. Add AI advice and alert rules, test on sample data
-5. Add remote control buttons and auto mode to the demo
-6. Test with local residents or farmers and record a short demo with real numbers
+### 1. Short-term: Improve the seedling trial
+- Grow each of the five crops (pak choy, kangkung, spinach, basil, and chili) in its own **labelled tray** so results don't mix.
+- Adjust **light and moisture** to keep the rockwool evenly damp and prevent fuzzy growth.
+- Log daily sprouting times and issues for every crop separately.
+
+### 2. Mid-term: Move to a nutrient water system
+- Transfer healthy seedlings into a small **recirculating nutrient water system**.
+- Test which crops handle **Al Dhannah's heat and salty water** conditions best.
+- Add simple, low-cost **water monitoring** (salinity, pH, and temperature) before building any automation.
+
+### 3. Long-term: Cooled greenhouse & local partnerships
+- Connect the sensor readings to a **phone app with AI alerts and advice** to help beginners manage moisture, cooling, and dosing without guessing.
+- Scale up to a **cooled greenhouse** designed for small growers.
+- **Partner with local farms and agribusinesses** in Al Dhannah to pilot the system and supply fresher, pesticide-free produce to the town[cite: 3, 4, 5, 6, 7].
 
 ## What we will measure
 
