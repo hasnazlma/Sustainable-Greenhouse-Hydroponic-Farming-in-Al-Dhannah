@@ -42,7 +42,7 @@ Produce can be harvested and sold within a day, so it stays fresher. Controlled 
 ### 3. Long-term: Cooled greenhouse & local partnerships
 - Connect the sensor readings to a **phone app with AI alerts and advice** to help beginners manage moisture, cooling, and dosing without guessing.
 - Scale up to a **cooled greenhouse** designed for small growers.
-- **Partner with local farms and agribusinesses** in Al Dhannah to pilot the system and supply fresher, pesticide-free produce to the town[cite: 3, 4, 5, 6, 7].
+- **Partner with local farms and agribusinesses** in Al Dhannah to pilot the system and supply fresher, pesticide-free produce to the town.
 
 ## What we will measure
 
